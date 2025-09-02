@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced DJs</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: #0d0d0d;
+      color: white;
+      text-align: center;
+      overflow-x: hidden;
+    }
+    header {
+      background: linear-gradient(135deg, #ff9900, #ff0033);
+      padding: 60px 20px;
+      position: relative;
+    }
+    header img {
+      width: 120px;
+      margin-bottom: 15px;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin: 10px 0;
+      color: gold;
+      animation: fadeInDown 1.5s;
+    }
+    header p {
+      font-size: 1.5rem;
+      color: #fff;
+      text-shadow: 0 0 10px #ff0033;
+      animation: fadeInUp 2s;
+    }
+    nav {
+      background: #1a1a1a;
+      padding: 15px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      margin: 0 15px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #ff9900;
+    }
+    section {
+      padding: 60px 20px;
+    }
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #ffcc00;
+    }
+    .contact-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      align-items: center;
+      margin-top: 20px;
+    }
+    .btn-contact {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 280px;
+      padding: 15px 20px;
+      font-size: 1.2rem;
+      font-weight: bold;
+      border-radius: 50px;
+      text-decoration: none;
+      color: white;
+      transition: transform 0.2s, box-shadow 0.3s;
+    }
+    .btn-contact:hover {
+      transform: scale(1.05);
+      box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+    }
+    .whatsapp { background: #25D366; }
+    .instagram { background: linear-gradient(45deg, #feda75, #d62976, #962fbf, #4f5bd5); }
+    .email { background: #ff4444; }
+    form {
+      max-width: 500px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      animation: fadeIn 2s;
+    }
+    input, textarea {
+      padding: 15px;
+      border-radius: 10px;
+      border: none;
+      font-size: 1rem;
+      outline: none;
+    }
+    button {
+      padding: 15px;
+      border-radius: 10px;
+      border: none;
+      font-size: 1.2rem;
+      font-weight: bold;
+      background: #ff0033;
+      color: white;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+    }
+    button:hover {
+      background: #cc0022;
+      transform: scale(1.05);
+    }
+    /* Animaciones */
+    @keyframes fadeInDown { from {opacity:0; transform:translateY(-30px);} to {opacity:1; transform:translateY(0);} }
+    @keyframes fadeInUp { from {opacity:0; transform:translateY(30px);} to {opacity:1; transform:translateY(0);} }
+    @keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
+    /* Botón flotante WhatsApp */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: white;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      text-decoration: none;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.3);
+      z-index: 1000;
+      animation: fadeIn 2s;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo-ad.png" alt="Logo AD">
+    <h1>Advanced DJs</h1>
+    <p>La música que enciende tu fiesta</p>
+  </header>
+
+  <nav>
+    <a href="#servicios">Servicios</a>
+    <a href="#musica">Música</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="servicios">
+    <h2>Servicios</h2>
+    <p>DJ profesional para fiestas privadas, casamientos, cumpleaños, boliches y eventos empresariales. 
+       Equipamiento de sonido e iluminación de última generación para garantizar un show inolvidable.</p>
+  </section>
+
+  <section id="musica">
+    <h2>Música</h2>
+    <img src="logo.png" alt="Logo" style="width:120px; margin:20px auto;">
+    <p>Especializado en géneros: <b>Electro, Dance, Pop y Reggaetón</b>. 
+       Remixes exclusivos y mezclas en vivo que hacen única cada presentación.</p>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <div class="contact-buttons">
+      <a href="https://wa.me/543584871451" target="_blank" class="btn-contact whatsapp">📲 WhatsApp</a>
+      <a href="https://instagram.com/advanceddjs" target="_blank" class="btn-contact instagram">📸 Instagram</a>
+      <a href="mailto:avanzadodjs@gmail.com" class="btn-contact email">✉️ Correo</a>
+    </div>
+
+    <h2 style="margin-top:50px;">Envíame un mensaje</h2>
+    <form action="https://formspree.io/f/mjkbpkob" method="POST">
+      <input type="text" name="nombre" placeholder="Tu nombre" required>
+      <input type="email" name="email" placeholder="Tu correo" required>
+      <textarea name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+      <button type="submit">Enviar Mensaje</button>
+    </form>
+  </section>
+
+  <a href="https://wa.me/543584871451" class="whatsapp-float">💬</a>
+</body>
+</html>
